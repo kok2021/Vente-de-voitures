@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoVente - Vente de Voitures</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- En-tête -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-car"></i>
+                <span>AutoVente</span>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#accueil" class="nav-link">Accueil</a></li>
+                    <li><a href="#voitures" class="nav-link">Voitures</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="burger-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Section Hero -->
+    <section id="accueil" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Trouvez votre voiture idéale</h1>
+                <p>Découvrez notre sélection de véhicules de qualité à des prix compétitifs</p>
+                <a href="#voitures" class="btn btn-primary">Voir nos voitures</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Voitures -->
+    <section id="voitures" class="cars-section">
+        <div class="container">
+            <h2>Nos Voitures</h2>
+            
+            <!-- Filtres par catégorie de prix -->
+            <div class="filters-container">
+                <h3>Filtrer par catégorie de prix</h3>
+                <div class="filter-buttons" id="filterButtons">
+                    <!-- Les boutons de filtre seront générés par JavaScript -->
+                </div>
+            </div>
+            
+            <div class="cars-grid" id="carsGrid">
+                <!-- Les voitures seront générées par JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Contactez-nous</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Informations</h3>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Boulevard Latrille, Cocody, Abidjan, Côte d'Ivoire</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <p>+225 27 22 49 50 00</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>contact@autovente.ci</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <p>Lun-Ven: 8h-18h | Sam: 9h-16h</p>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nom complet *</label>
+                        <input type="text" id="name" name="name" required>
+                        <span class="error-message" id="nameError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                        <span class="error-message" id="emailError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Téléphone</label>
+                        <input type="tel" id="phone" name="phone">
+                        <span class="error-message" id="phoneError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                        <span class="error-message" id="messageError"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Envoyer</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modale de détail de voiture -->
+    <div class="modal" id="carModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body" id="modalBody">
+                <!-- Le contenu de la modale sera généré par JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Pied de page -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>AutoVente Côte d'Ivoire</h4>
+                    <p>Votre partenaire de confiance pour l'achat et la vente de véhicules en Côte d'Ivoire depuis 2010.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Nos Services</h4>
+                    <ul>
+                        <li>Vente de véhicules neufs et d'occasion</li>
+                        <li>Financement automobile</li>
+                        <li>Assurance véhicule</li>
+                        <li>Service après-vente</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Boulevard Latrille, Cocody, Abidjan</p>
+                    <p><i class="fas fa-phone"></i> +225 27 22 49 50 00</p>
+                    <p><i class="fas fa-envelope"></i> contact@autovente.ci</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Suivez-nous</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 AutoVente Côte d'Ivoire. Tous droits réservés. | Agréé par le Ministère du Commerce de Côte d'Ivoire</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
